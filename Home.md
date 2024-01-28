@@ -11,6 +11,4 @@ Dit dient als mijn persoonlijke wiki en bevat mijn individuele bijdragen aan dez
 
 [🤺 Bouwen](https://github.com/iBadr49/plantswap-webapplicatie/wiki/3.-Bouwen)
 
-[🚀 Integreren](https://github.com/iBadr49/plantswap-webapplicatie/wiki/4.-Integreren)
-
 [🧪 Testen](https://github.com/iBadr49/plantswap-webapplicatie/wiki/5.-Testen)
