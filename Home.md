@@ -5,12 +5,12 @@ Dit dient als mijn persoonlijke wiki en bevat mijn individuele bijdragen aan dez
 ***
 
 
-[☕ Analyseren]()
+[☕ Analyseren](https://github.com/iBadr49/plantswap-webapplicatie/wiki/1.-Analyse)
 
-[🎨 Ontwerpen]()
+[🎨 Ontwerpen](https://github.com/iBadr49/plantswap-webapplicatie/wiki/2.-Ontwerpen)
 
-[🤺 Bouwen]()
+[🤺 Bouwen](https://github.com/iBadr49/plantswap-webapplicatie/wiki/3.-Bouwen)
 
-[🚀 Integreren]()
+[🚀 Integreren](https://github.com/iBadr49/plantswap-webapplicatie/wiki/4.-Integreren)
 
-[🧪 Testen]()
+[🧪 Testen](https://github.com/iBadr49/plantswap-webapplicatie/wiki/5.-Testen)
